@@ -20,3 +20,7 @@ Welcome to the BMR_Insurgency_JTF2 wiki!
 
 ###Version 1.3###
 - Changed and added BLUFOR units
+
+###Version 1.3.1###
+- Completely Removed FAR Revive
+- Tweaked default parameters 
